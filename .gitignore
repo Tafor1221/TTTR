@@ -1,0 +1,18 @@
+﻿# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor and tooling
+.vscode/
+.idea/
+node_modules/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Local backups / test captures
+_backups/
+debug-*.png
+review-*.png

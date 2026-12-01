@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#05080b">
+  <meta name="description" content="TropVPN направляет интернет-трафик через VPN-сервер в Нидерландах. Инструкция по подключению и ответы на вопросы.">
+  <title>TropVPN — интернет без границ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="lenis.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="lenis.min.js" defer></script>
+  <script src="scroll.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="landing">
+    <header class="site-header">
+      <div class="header-shell">
+        <a class="brand" href="#top" aria-label="TropVPN — главная">
+          <img src="logo-mark.svg" alt="" aria-hidden="true">
+          <span class="brand-name">TropVPN</span>
+        </a>
+        <nav class="main-nav" aria-label="Основная навигация">
+          <a href="#route">Маршрут</a>
+          <a href="#setup">Подключение</a>
+          <a href="#faq">Вопросы</a>
+        </nav>
+        <a class="telegram-button header-telegram" href="https://t.me/tropvpn" target="_blank" rel="noopener noreferrer">
+          <span class="telegram-button__fill" aria-hidden="true"></span>
+          <span class="telegram-button__content">
+            <span>Telegram</span>
+            <img class="telegram-button__arrow-icon" src="assets/icons/arrow-up-right.png" alt="">
+          </span>
+          <span class="telegram-button__content telegram-button__content--inverted" aria-hidden="true">
+            <span>Telegram</span>
+            <img class="telegram-button__arrow-icon" src="assets/icons/arrow-up-right.png" alt="">
+          </span>
+        </a>
+      </div>
+    </header>
+
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-word" aria-hidden="true">
+        <canvas id="ascii-word"></canvas>
+      </div>
+
+      <div class="hero-shell">
+        <div class="hero-copy">
+          <h1 id="hero-title">Интернет <span>без границ.</span></h1>
+          <p class="hero-description">
+            Сайты видят адрес сервера TropVPN вместо IP вашей сети.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-button" href="#setup">
+              Как подключиться
+              <img class="inline-arrow-icon" src="assets/icons/arrow-down-right.png" alt="">
+            </a>
+            <span class="action-note">3 дня новым пользователям</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="content-section route-section" id="route" aria-labelledby="route-title">
+      <div class="section-shell">
+        <div class="section-divider" aria-hidden="true">
+          <span class="divider-line"></span>
+          <span class="divider-code" data-code>00000000</span>
+          <span class="divider-line"></span>
+        </div>
+        <div class="section-intro">
+          <div class="section-intro-copy">
+            <h2 id="route-title">Как проходит <span>соединение.</span></h2>
+          </div>
+        </div>
+
+        <div class="terminal-panel route-terminal" aria-label="Маршрут соединения TropVPN">
+          <div class="terminal-topbar">
+            <span class="terminal-title">TROPVPN / ROUTE</span>
+            <span class="terminal-window-state">OUTBOUND</span>
+          </div>
+          <div class="terminal-body route-terminal-body">
+            <p><span class="terminal-prompt">$</span> tropvpn --route</p>
+            <div class="route-diagram" aria-label="Маршрут: устройство, сервер TropVPN в Нидерландах, сайт или сервис">
+              <div class="route-node">
+                <span class="route-node-symbol" aria-hidden="true">[ ]</span>
+                <strong>Ваше устройство</strong>
+                <span>Happ · Incy · V2RayTun</span>
+              </div>
+              <div class="route-connector" aria-hidden="true"><span></span></div>
+              <div class="route-node route-node-main">
+                <span class="route-node-symbol" aria-hidden="true">{VPN}</span>
+                <strong>Сервер TropVPN</strong>
+                <span>Нидерланды</span>
+              </div>
+              <div class="route-connector" aria-hidden="true"><span></span></div>
+              <div class="route-node">
+                <span class="route-node-symbol" aria-hidden="true">&lt;/&gt;</span>
+                <strong>Сайт или сервис</strong>
+                <span>Видит IP сервера</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section setup-section" id="setup" aria-labelledby="setup-title">
+      <div class="section-shell">
+        <div class="section-divider" aria-hidden="true">
+          <span class="divider-line"></span>
+          <span class="divider-code" data-code>00000000</span>
+          <span class="divider-line"></span>
+        </div>
+        <div class="section-intro">
+          <div class="section-intro-copy">
+            <h2 id="setup-title">Подключить <span>просто.</span></h2>
+          </div>
+        </div>
+
+        <div class="terminal-panel setup-terminal" aria-label="Инструкция по подключению TropVPN">
+          <div class="terminal-topbar">
+            <span class="terminal-title">TROPVPN / SETUP</span>
+            <span class="terminal-window-state">QUICK START</span>
+          </div>
+          <div class="terminal-body setup-terminal-body">
+            <p><span class="terminal-prompt">$</span> tropvpn --setup</p>
+
+            <div class="setup-steps">
+              <article class="setup-step">
+                <span class="setup-step-number">01</span>
+                <div>
+                  <h3>Откройте Telegram-бота</h3>
+                  <p>Запустите TropVPN. Новым пользователям автоматически начисляются три дня доступа.</p>
+                </div>
+              </article>
+              <article class="setup-step">
+                <span class="setup-step-number">02</span>
+                <div>
+                  <h3>Скопируйте ссылку подписки</h3>
+                  <p>Она находится в разделе «Профиль» бота.</p>
+                </div>
+              </article>
+              <article class="setup-step">
+                <span class="setup-step-number">03</span>
+                <div>
+                  <h3>Добавьте её в приложение</h3>
+                  <p>Подойдут Happ, Incy или V2RayTun. Импортируйте ссылку и включите соединение.</p>
+                </div>
+              </article>
+            </div>
+
+            <div class="setup-terminal-meta">
+              <div class="setup-meta-item"><span>SERVER</span><strong>Netherlands</strong></div>
+              <div class="setup-meta-item"><span>PROTOCOL</span><strong>VLESS</strong></div>
+              <div class="setup-meta-item"><span>CLIENTS</span><strong>Happ · Incy · V2RayTun</strong></div>
+              <div class="setup-meta-item"><span>DEVICES</span><strong>Up to 3</strong></div>
+            </div>
+
+            <div class="setup-terminal-actions">
+              <span>ГОТОВЫ НАЧАТЬ?</span>
+              <a class="telegram-button setup-telegram-button" href="https://t.me/tropvpn" target="_blank" rel="noopener noreferrer">
+                <span class="telegram-button__fill" aria-hidden="true"></span>
+                <span class="telegram-button__content">
+                  <span>Открыть Telegram</span>
+                  <img class="telegram-button__arrow-icon" src="assets/icons/arrow-up-right.png" alt="">
+                </span>
+                <span class="telegram-button__content telegram-button__content--inverted" aria-hidden="true">
+                  <span>Открыть Telegram</span>
+                  <img class="telegram-button__arrow-icon" src="assets/icons/arrow-up-right.png" alt="">
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section faq-section" id="faq" aria-labelledby="faq-title">
+      <div class="section-shell">
+        <div class="section-divider" aria-hidden="true">
+          <span class="divider-line"></span>
+          <span class="divider-code" data-code>00000000</span>
+          <span class="divider-line"></span>
+        </div>
+        <div class="section-intro">
+          <div class="section-intro-copy">
+            <h2 id="faq-title">Частые <span>вопросы.</span></h2>
+          </div>
+        </div>
+
+        <div class="terminal-panel faq-terminal" aria-label="Частые вопросы о TropVPN">
+          <div class="terminal-topbar">
+            <span class="terminal-title">TROPVPN / HELP</span>
+            <span class="terminal-window-state">FAQ</span>
+          </div>
+          <div class="terminal-body faq-terminal-body">
+            <p><span class="terminal-prompt">$</span> tropvpn --help</p>
+            <div class="faq-list">
+              <details class="faq-item">
+                <summary>VPN делает меня полностью анонимным?<span class="faq-toggle" aria-hidden="true"></span></summary>
+                <div class="faq-answer">
+                  <p>Нет. VPN заменяет видимый для сайтов IP-адрес на адрес сервера, но не скрывает ваши действия внутри аккаунтов, cookies или цифровой отпечаток браузера.</p>
+                </div>
+              </details>
+              <details class="faq-item">
+                <summary>Сколько устройств можно подключить?<span class="faq-toggle" aria-hidden="true"></span></summary>
+                <div class="faq-answer">
+                  <p>До трёх устройств на одну подписку.</p>
+                </div>
+              </details>
+              <details class="faq-item">
+                <summary>Что делать, если не получается подключиться?<span class="faq-toggle" aria-hidden="true"></span></summary>
+                <div class="faq-answer">
+                  <p>Проверьте, что ссылка подписки добавлена в Happ, Incy или V2RayTun и профиль включён. Если проблема остаётся, напишите в поддержку.</p>
+                </div>
+              </details>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer section-shell footer-shell" id="contact">
+      <a class="footer-brand" href="#top">TropVPN</a>
+      <span>© TROPVPN</span>
+    </footer>
+  </main>
+
+        <div class="terminal-panel session-terminal hero-motd-terminal">
+          <div class="terminal-topbar">
+            <span class="terminal-title">TROPVPN / MOTD</span>
+            <span class="terminal-window-state">ROTATING OUTPUT</span>
+          </div>
+          <div class="terminal-body session-terminal-body">
+            <p class="session-command"><span class="terminal-prompt">$</span> tropvpn --motd</p>
+            <div class="session-output" aria-label="Сообщение TropVPN">
+              <span class="session-output-text" data-terminal-text></span><span class="session-output-last" data-terminal-last></span><span class="session-cursor" aria-hidden="true"></span>
+            </div>
+          </div>
+        </div>
+</body>
+</html>
